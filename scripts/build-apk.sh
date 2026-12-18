@@ -211,7 +211,7 @@ mkdir -p "$O/assets" && cp LICENSE "$O/assets/LICENSE"
 # One signing key for every build, so a new build installs over the last one.
 KS=build/debug.keystore
 [ -f "$KS" ] || keytool -genkeypair -keystore "$KS" -storepass android -keypass android -alias debug -keyalg RSA \
-  -keysize 2048 -validity 10000 -dname "CN=iDroid debug" >/dev/null 2>&1
-"$APKSIGNER" sign --ks "$KS" --ks-pass pass:android --key-pass pass:android --out "$O/idroid.apk" "$O/aligned.apk"
-ls -l "$O/idroid.apk"
+  -keysize 2048 -validity 10000 -dname "CN=VetTV Pocket debug" >/dev/null 2>&1
+"$APKSIGNER" sign --ks "$KS" --ks-pass pass:android --key-pass pass:android --out "$O/vettv-pocket.apk" "$O/aligned.apk"
+ls -l "$O/vettv-pocket.apk"
 echo "build-apk.sh: version $VERSION_NAME ($VERSION_CODE)"

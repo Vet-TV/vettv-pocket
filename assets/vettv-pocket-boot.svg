@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" width="400" height="400" role="img" aria-label="VetTV Pocket boot animation">
+<!-- Written by tools/gen_logo.py. -->
+<title>VetTV Pocket boot animation</title>
+<desc>VetTV Pocket logo and boot emblem by VetTV Studios (original artwork for the VetTV Pocket fork of iDroid).</desc>
+<rect x="-200" y="-200" width="400" height="400" rx="56" fill="#0E1116"/>
+<g transform="translate(0 9)">
+<g opacity="1">
+  <animate attributeName="opacity" dur="5.6s" repeatCount="indefinite" keyTimes="0;0.1;0.9;1" values="0;1;1;0"/>
+  <g>
+    <animateTransform attributeName="transform" type="scale" dur="5.6s" repeatCount="indefinite" keyTimes="0;0.11;0.15;1" values="0.82;1.03;1;1"/>
+    <path fill="#E53935" d="M-56,-82L56,-82A36,36 0 0 1 92,-46L92,46A36,36 0 0 1 56,82L-56,82A36,36 0 0 1 -92,46L-92,-46A36,36 0 0 1 -56,-82Z"/>
+  </g>
+  <g>
+    <animate attributeName="opacity" dur="5.6s" repeatCount="indefinite" keyTimes="0;0.08;0.17;1" values="0;0;1;1"/>
+    <animateTransform attributeName="transform" type="translate" dur="5.6s" repeatCount="indefinite" keyTimes="0;0.08;0.17;1" values="0 -16;0 -16;0 0;0 0"/>
+    <path fill="#E53935" d="M-31,-100L31,-100A5,5 0 0 1 36,-95L36,-95A5,5 0 0 1 31,-90L-31,-90A5,5 0 0 1 -36,-95L-36,-95A5,5 0 0 1 -31,-100Z"/>
+  </g>
+  <g>
+    <animate attributeName="opacity" dur="5.6s" repeatCount="indefinite" keyTimes="0;0.14;0.24;1" values="0;0;1;1"/>
+    <animateTransform attributeName="transform" type="scale" dur="5.6s" repeatCount="indefinite" keyTimes="0;0.14;0.23;0.27;1" values="0.65;0.65;1.04;1;1"/>
+    <path fill="#F5F5F7" d="M-52,-36L-27,-36L0,18L27,-36L52,-36L11,48L-11,48Z"/>
+  </g>
+  <g>
+    <animate attributeName="opacity" dur="5.6s" repeatCount="indefinite" keyTimes="0;0.24;0.33;0.55;0.75;0.95;1" values="0;0;1;0.55;1;0.55;1"/>
+    <path fill="#F5F5F7" d="M-10.5,-40A10.5,10.5 0 1 0 10.5,-40A10.5,10.5 0 1 0 -10.5,-40Z"/>
+  </g>
+</g>
+</g>
+</svg>

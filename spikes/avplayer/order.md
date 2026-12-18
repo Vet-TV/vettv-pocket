@@ -40,7 +40,7 @@ ffmpeg -v error -f lavfi -i testsrc2=size=854x480:rate=30:duration=2 \
 dir=$(adb shell mktemp -d /data/local/tmp/avc.XXXXXXXX | tr -d '\r')
 adb push "$out/test.jar" "$out/order.mp4" "$dir/"
 adb shell chmod 444 "$dir/test.jar"
-probe="CLASSPATH=$dir/test.jar app_process /system/bin dev.idroid.panel.AvcOrder $dir/order.mp4"
+probe="CLASSPATH=$dir/test.jar app_process /system/bin com.vettvstudios.pocket.AvcOrder $dir/order.mp4"
 adb shell "$probe --default"
 adb shell "$probe" > "$out/decode.log"
 python3 spikes/avplayer/verify-order.py "$out/order.mp4" "$out/decode.log" --ordered

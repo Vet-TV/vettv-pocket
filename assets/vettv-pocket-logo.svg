@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" width="400" height="400" role="img" aria-label="VetTV Pocket by VetTV Studios">
+<!-- Written by tools/gen_logo.py. -->
+<title>VetTV Pocket by VetTV Studios</title>
+<desc>VetTV Pocket logo and boot emblem by VetTV Studios (original artwork for the VetTV Pocket fork of iDroid).</desc>
+<rect x="-200" y="-200" width="400" height="400" rx="56" fill="#0E1116"/>
+<g transform="translate(0 9)">
+<path fill="#E53935" d="M-56,-82L56,-82A36,36 0 0 1 92,-46L92,46A36,36 0 0 1 56,82L-56,82A36,36 0 0 1 -92,46L-92,-46A36,36 0 0 1 -56,-82ZM-31,-100L31,-100A5,5 0 0 1 36,-95L36,-95A5,5 0 0 1 31,-90L-31,-90A5,5 0 0 1 -36,-95L-36,-95A5,5 0 0 1 -31,-100Z"/>
+<path fill="#F5F5F7" d="M-52,-36L-27,-36L0,18L27,-36L52,-36L11,48L-11,48ZM-10.5,-40A10.5,10.5 0 1 0 10.5,-40A10.5,10.5 0 1 0 -10.5,-40Z"/>
+</g>
+</svg>

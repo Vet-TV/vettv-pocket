@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-package dev.idroid.panel;
+package com.vettvstudios.pocket;
 
 import android.graphics.ImageFormat;
 import android.graphics.Rect;
